@@ -1,8 +1,10 @@
-* Pages
-** Home
-** Examples
-** Expanders
-** Exposed functions
-** FAQ
-** Getting Started
-** Implementation
+* Documentation
+- [[Home]]
+- [[Examples]]
+- [[Expanders]]
+- [[Exposed functions]]
+- [[FAQ]]
+- [[Getting Started]]
+- [[Implementation]]
+
+* Practitioners Note

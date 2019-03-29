@@ -1,1 +1,3 @@
-Welcome to the Bindle wiki!
+# Welcome to the Bindle wiki
+### What is bindle?
+Bindle is 

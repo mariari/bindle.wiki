@@ -1,5 +1,5 @@
 * Welcome to the Bindle wiki
-## What is bindle?
+** What is bindle?
 Bindle is a module system for Common Lisp inspired by ocaml modules. Bindle allows
 - First class modules
 - Module signatures

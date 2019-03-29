@@ -1,2 +1,12 @@
 * Expanders
-** Roll your own
+- Since Common Lips Does not like being able to switch what package symbols a user types compile to, we've had to devise a way to change what package functions compile to.
+- This is done via the user of Expanders.
+- Expanders are functions that take a syntax-list, a [[http://clhs.lisp.se/Body/26_glo_p.htm#package_designator][package designator]], and an export-set and produces a Handle 
+
+** Types and What They Mean
+*** Package Designator
+
+*** Export-Set
+*** Handle
+
+** How to roll your own

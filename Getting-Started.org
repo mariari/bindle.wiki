@@ -1,10 +1,10 @@
 * Requirements
 - ASDF3
-  + https://common-lisp.net/project/asdf/
+  + [[https://common-lisp.net/project/asdf/]]
 - A Lisp compiler (currently only tested for SBCL)
-  + http://www.sbcl.org/
+  + [[http://www.sbcl.org/]]
     * Comes with ASDF3
-  + https://clisp.sourceforge.io/
+  + [[https://clisp.sourceforge.io/]]
     * Does not come with ASDF3
 * How to Download
 - Run =git clone https://github.com/mariari/Bindle=

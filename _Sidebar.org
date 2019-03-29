@@ -1,10 +1,9 @@
-* Documentation
 - [[Home]]
-- [[Examples]]
-- [[Expanders]]
-- [[Exposed functions]]
-- [[FAQ]]
 - [[Getting Started]]
-- [[Implementation]]
-
+- [[FAQ]]
+* Documentation
+- [[Examples]]
+- [[Exposed functions]]
 * Practitioners Note
+- [[Expanders]]
+- [[Implementation]]

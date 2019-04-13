@@ -1,5 +1,6 @@
-* defmodule BNF
+The formal syntax of a =defmodule= statement is stored in the following bnf.
 
+*** defmodule BNF
 #+BEGIN_EXAMPLE
   final := (defmodule <module_name> <mod_term>)
          | (defmodule <module_name> <doc_string> <mod_term>)
@@ -30,4 +31,3 @@
           | struct (<sig>) <definiitons>
   definitions := <valid_lisp>
 #+END_EXAMPLE
-

@@ -1,4 +1,4 @@
-The formal syntax of a =defmodule= statement is stored in the following bnf.
+The formal syntax of a =defmodule= statement is given by the following bnf.
 
 *** defmodule BNF
 #+BEGIN_EXAMPLE

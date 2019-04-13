@@ -1,5 +1,29 @@
 * Modules
-** Sig
+** Signatures
+- Signatures, often referred to as =sig=, are module
+  interfaces.
+- An example signature is as follows
+  #+BEGIN_SRC lisp
+    (defmodule *example* sig
+      (fun f &key f ms)
+      (val a)
+      g h l)
+  #+END_SRC
+  + =f=, =g=, =h=, =l= are all functions. We specify that f has
+    keyword arguments f and ms
+  + =a= is a value, and thus not a function
+- If a function fails to satisfy the signature, then an error messages
+  is given
+- Currently if one gives a function where a value is given, the
+  signature does not error!
+  #+BEGIN_SRC lisp
+    (eval-when (:compile-toplevel :load-toplevel :execute)
+      (defmodule *fun* sig (fun f f)))
+
+    (defmodule struct *fun* (defun g () 3))
+    ;; => "Please include these symbols, (F), in your
+    ;;     definition to staisfy your signature"
+  #+END_SRC
 ** Struct
 ** Functor
 *** Functor's Hidden Module Named argument

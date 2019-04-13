@@ -2,10 +2,10 @@
 - [[Getting Started]]
 - [[FAQ]]
 * Documentation
-- [[Examples]]
-- [[Exposed functions]]
 - [[Modules]]
   + [[Anonymous modules]]
+- [[Examples]]
+- [[Exposed functions]]
 - [[Formal syntax]]
 * Practitioners Note
 - [[Expanders]]

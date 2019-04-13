@@ -12,3 +12,4 @@ Bindle is a module system for Common Lisp inspired by ocaml modules. Bindle allo
 - Lightweight
 
 ** Requirements
+- ASDF3

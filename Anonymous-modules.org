@@ -1,0 +1,40 @@
+* Anonymous modules
+- One can choose to make a module without a name by simply saying
+  =(defmodule <name>)= where =<name>= is struct functor or sig. Which
+  can be seen in the example below
+  #+BEGIN_SRC lisp
+    (defmodule sig
+      (fun return m)
+      (fun bind f ms)
+      (fun map  f ms))
+
+    (defmodule struct ()
+      (defun map (f xs)
+        (mapcar f xs))
+
+      (defun bind (f xs)
+        (mapcan f xs))
+
+      (defun return (x) (list x)))
+
+    ;; for the repl may need (locally (declare #+sbcl(sb-ext:muffle-conditions cl:warning)) ...)
+    ;; just to avoid a non existent error!
+    (defmodule functor ((foo (sig create eval-t (val name)))) (sig (fun eval))
+      (defparameter *value* (foo.create 0))
+      (defun eval ()
+        (foo.eval-t *value* '())))
+  #+END_SRC
+
+- In the above example, we can also see that any place where a
+  signature is required, we can place an anonymous signature in its
+  place.
+  #+BEGIN_SRC lisp
+    (defmodule struct (sig map bind return)
+      (defun map (f xs)
+        (mapcar f xs))
+
+      (defun bind (f xs)
+        (mapcan f xs))
+
+      (defun return (x) (list x)))
+  #+END_SRC

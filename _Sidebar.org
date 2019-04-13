@@ -4,6 +4,9 @@
 * Documentation
 - [[Examples]]
 - [[Exposed functions]]
+- [[Modules]]
+  + [[Anonymous modules]]
+- [[Formal syntax]]
 * Practitioners Note
 - [[Expanders]]
 - [[Implementation]]

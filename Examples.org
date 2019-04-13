@@ -5,7 +5,7 @@ Here are some code examples for using bindle.
 *** Usage
 
 ** Signatures
-*** Creation 
+*** Creation
 *** Usage
 
 ** Functors
